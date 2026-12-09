@@ -1,6 +1,6 @@
 # [TSB-1027] - Mitigation Advisory for (Java4Shell)
 
-The files in this directory are related to **[TSB-1027] - Mitigation Advisory for (Java4Shell)** (`CVE-2026-114938`), specifically for **Cloudera Data Engineering (CDE) on Cloud** (Public Cloud and Private Cloud).
+The files in this directory are related to **[TSB-1027] - Mitigation Advisory for (Java4Shell)** (`CVE-2026-114938`), specifically for **Cloudera Data Engineering (CDE) on Cloud**.
 
 ## Included Files
 
